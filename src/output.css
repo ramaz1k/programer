@@ -208,6 +208,18 @@
   .h-\[25px\] {
     height: 25px;
   }
+  .w-\[0\%\] {
+    width: 0%;
+  }
+  .w-\[40\%\] {
+    width: 40%;
+  }
+  .w-\[40\] {
+    width: 40;
+  }
+  .w-\[50\%\] {
+    width: 50%;
+  }
   .w-\[80\%\] {
     width: 80%;
   }
@@ -219,6 +231,9 @@
   }
   .w-\[170px\] {
     width: 170px;
+  }
+  .w-\[200px\] {
+    width: 200px;
   }
   .w-\[250px\] {
     width: 250px;
@@ -237,6 +252,9 @@
   }
   .max-w-\[90\%\] {
     max-width: 90%;
+  }
+  .max-w-\[100\%\] {
+    max-width: 100%;
   }
   .border-collapse {
     border-collapse: collapse;
@@ -326,6 +344,9 @@
   .bg-\[\#F9F8FD\] {
     background-color: #F9F8FD;
   }
+  .bg-\[\#F15525\] {
+    background-color: #F15525;
+  }
   .bg-\[\#FF6F50\] {
     background-color: #FF6F50;
   }
@@ -373,6 +394,9 @@
   }
   .px-\[20px\] {
     padding-inline: 20px;
+  }
+  .px-\[30px\] {
+    padding-inline: 30px;
   }
   .px-\[40px\] {
     padding-inline: 40px;
